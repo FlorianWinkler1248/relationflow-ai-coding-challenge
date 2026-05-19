@@ -51,5 +51,7 @@ resolver returns.
 
 ## Final commit SHA
 
-`PENDING` — local solution commit; confirm or replace with the final commit
+`ec8ff547b765ac93b455bfd720612008216347a9`
+
+This is the local solution commit. Confirm or replace it with the final commit
 SHA after pushing to the private candidate repository.
